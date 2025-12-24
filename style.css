@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff5f7;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 220px;
+    background: #ffffff;
+    padding: 30px 20px;
+    border-right: 1px solid #eee;
+}
+
+.sidebar h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-top: 0;
+}
+
+.sidebar li {
+    margin: 30px 0;
+    cursor: pointer;
+    color: #555;
+}
+
+.sidebar li:hover {
+    color: #e78ca0;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 40px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.tagline {
+    color: #e78ca0;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.hero-text p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.hero-image {
+    width: 50px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.hero-image img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    margin-top: 80px;
+    padding-left: 100px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    width: 250px;
+    min-height: 300px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin: 5px 0;
+}
+
+.card p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #777;
+}
+
+.studio-name {
+    font-family: 'Playfair Display';
+    font-size: 52px;
+    line-height: 1.1;
+}
+
+.studio-name span {
+    display: block;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar-contact {
+    margin-top: 40px;
+}
+
+.sidebar-contact p {
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.special-icons i {
+    font-size: 18px;
+    margin-right: 12px;
+    cursor: pointer;
+    color: #777;
+}
+
+.special-icons i:hover {
+    color: #e78ca0;
+}
+
+.blue-heading {
+    color: #3a6ea5;
+}
+
+.address {
+    margin-top: 40px;
+    padding-left: 100px;
+    color: #555;
+}
+
+.address p:first-child {
+    color: #3a6ea5;
+    margin-bottom: 5px;
+}
+
